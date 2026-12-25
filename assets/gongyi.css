@@ -1,0 +1,28 @@
+.pick{display:flex;flex-wrap:wrap;gap:0;margin:24px 0 14px;border:1px solid var(--line);background:#fff}
+.pick button{flex:1 1 auto;padding:8px 14px 9px;text-align:left;border-right:1px solid var(--line);line-height:1.35}
+.pick button:last-child{border-right:0}
+.pick b{font:400 20px/1.2 var(--you);display:block}
+.pick span{font-size:12.5px;color:var(--ink3)}
+.pick button:hover{background:var(--paper2)}
+.pick button[aria-selected=true]{background:var(--steel);color:#fff}
+.pick button[aria-selected=true] span{color:#b9c6cf}
+.bench{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:26px;align-items:start}
+.dia canvas{width:100%;height:560px;display:block;touch-action:none;cursor:crosshair;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips button{border:1px solid var(--line);background:#fff;padding:3px 11px;font-size:14px;line-height:1.6}
+.chips button:hover{background:var(--paper2)}
+.chips button[aria-pressed=true]{background:var(--steel);color:#fff;border-color:var(--steel)}
+.lens{width:min(100%,400px);margin:0 auto;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#0c1114;border:12px solid var(--steel);box-shadow:0 0 0 1px #0c1114}
+.lens canvas{width:100%;height:100%;display:block}
+.ctl{display:flex;justify-content:center;gap:8px;margin:14px 0 6px}
+#read h2{font:400 26px/1.25 var(--you);text-align:center;margin-top:8px}
+#read p{margin:4px 0 0;font-size:15px;text-align:center;color:var(--ink2)}
+.stack{display:flex;height:22px;margin:12px 0 6px;border:1px solid var(--ink)}
+.stack i{display:block;height:100%}
+.keys{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;justify-content:center}
+.keys i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border:1px solid rgba(24,33,42,.45)}
+#cc{width:100%;height:120px;display:block;margin-top:14px}
+.story{max-width:46em;margin-top:26px}
+.story h2{font:400 28px/1.25 var(--you)}
+.story p{margin:8px 0 0;font-size:16px;line-height:1.9}
+@media (max-width:900px){.bench{grid-template-columns:minmax(0,1fr);gap:14px}.dia{display:contents}.eye{order:3}.story{order:4}.dia canvas{height:400px}.pick button{flex:1 1 28%;padding:6px 10px}.pick b{font-size:18px}}

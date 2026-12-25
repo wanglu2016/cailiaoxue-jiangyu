@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>性质：材料的海图 · 材料学疆域图</title>
+<meta name="description" content="一百四十一种材料，十种性质，任选两种当经纬。金属、陶瓷、木头、塑料各占一片大陆，中间的海是还没有材料的地方。">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/xingzhi.css">
+</head>
+<body>
+<header class="top"></header>
+<main class="wrap">
+  <div class="lead"><h1>材料的海图</h1><p>任选两种性质当经纬，材料会自己聚成大陆。英国人阿什比 1989 年这样画了第一张，工程师从此有了选材料的地图。大陆之间的海，是还没有材料的地方。</p></div>
+  <div class="task" id="task" role="group" aria-label="要做什么"></div>
+  <section class="sea">
+    <div class="ch">
+      <div class="ax"><label>竖着看 <select id="ay"></select></label><label>横着看 <select id="axx"></select></label><label class="yr">到 <input id="yr" type="range" min="0" max="1000" value="1000" aria-label="年份"> <output id="yo">2026 年</output></label></div>
+      <canvas id="cv" tabindex="0" aria-label="材料性质图"></canvas>
+      <div class="fam" id="fam"></div>
+    </div>
+    <div class="pick2" id="side"></div>
+  </section>
+  <p class="note" style="margin-top:26px">每种材料取一个常见牌号的典型值，由人工智能（Claude）凭通行手册的知识整理，没有逐条查证原始文献；真实的牌号之间可以差几倍。纯金属的数与 pymatgen 收录的元素数据核对过。强度：金属取屈服，陶瓷取抗弯，纤维取抗拉，所以不同类之间只能粗比。价钱是 2020 年代中期的量级。选材料做正经东西，请查供应商的数据。</p>
+  <footer class="foot"></footer>
+</main>
+<script src="assets/site.js"></script>
+<script src="assets/d-xingzhi.js"></script>
+<script src="assets/xingzhi.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>结构：谁和谁见过面 · 材料学疆域图</title>
+<meta name="description" content="四万五千种真实晶体，八十九种元素，三千九百一十六对组合。哪些元素常在一起，哪些从没见过面；还有七十八种晶体可以转着看。">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/jiegou.css">
+</head>
+<body>
+<header class="top"></header>
+<main class="wrap">
+  <div class="lead"><h1>谁和谁见过面</h1><p>八十九种元素两两配对，一共 3,916 对。这里数了 45,229 种测过结构的晶体，看每一对在几种晶体里同时出现。颜色越热，见面越多；空着的格子，在这份名单里从没见过面。</p></div>
+  <section class="pair">
+    <div class="mx">
+      <div class="row"><div class="seg" id="ord" role="group" aria-label="排序"><button aria-pressed="true">按化学脾气排</button><button aria-pressed="false">按原子序数排</button></div><div class="seg" id="col" role="group" aria-label="颜色"><button aria-pressed="true">见面次数</button><button aria-pressed="false">是不是金属</button></div></div>
+      <canvas id="mx" tabindex="0" aria-label="元素配对矩阵"></canvas>
+      <div class="bar" id="bar"></div>
+    </div>
+    <div class="rt"><div id="pt" aria-label="元素周期表"></div><div id="info"></div></div>
+  </section>
+  <section class="sec">
+    <h2>转着看</h2><p class="txt">七十八种晶体，每种都在材料史上占过位置。按住拖动，滚轮放大。</p>
+    <div class="view"><div class="names" id="names"></div><div class="stage"><canvas id="xt"></canvas><div id="xi"></div></div></div>
+  </section>
+  <section class="sec">
+    <h2>二百三十种排法，偏爱几种</h2><p class="txt">对称性只允许二百三十种空间群。四万五千种晶体挑下来，冷热极不均匀。一格是一种，格子的颜色是用过它的晶体数。</p>
+    <div id="sg"></div><div id="sgi"></div>
+  </section>
+  <p class="note" style="margin-top:30px">数据是 MP-20：Materials Project 里来自无机晶体结构数据库（ICSD）、晶胞不超过二十个原子、算来大致稳定的 45,229 种，由 Xie 等人整理。晶胞大的（许多沸石、磁铁、氧化物）和所有有机物不在里面，所以“没见过面”只在这份名单里成立。是不是金属按量子力学计算的能隙判断，这种算法会把一部分半导体错算成金属。</p>
+  <footer class="foot"></footer>
+</main>
+<script src="assets/site.js"></script>
+<script src="assets/d-jiegou.js"></script>
+<script src="assets/d-jingti.js"></script>
+<script src="assets/crystal.js"></script>
+<script src="assets/jiegou.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# 标题|一句话|城
+一把刀的三千年|硬和韧从来不肯住在一起。看人怎样把它们锻进同一块铁。|bloom,quench,castiron,chaogang,guangang,wootz,katana,crucible,sorby,martens,ttt,stainless,trip,dpsteel
+从沙子到芯片|同一种沙子，差别只在干净的程度。|braun,ge,czoch,wilson,pnj,transistor,sitrans,siemensp,planar,photores,sige,highk,finfet,euv,gaa
+白色的金子|中国烧了两千年，欧洲追了三百年。|pot,protocelain,celadon,whiteware,bluewhite,meissen,bonechina,sinteral,lucalox,zrtough,plasticsin
+碰巧撞上的|机会给了很多人，只有几个人没有把它倒掉。|dural,vulcan,xray,laminated,stainless,ptfe,glassceram,kevlar,condpoly,quasic,c60,febased,graphene
+房子用什么撑起来|人类用得最多的材料，也最不起眼。|mudbrick,limeplaster,romanconc,smeaton,portland,rebar,bessemer,abrams,prestress,superplast,rpc,clt,lc3
+追一个零|一百多年，从零下二百六十九度往上爬。|onnes,meissner,nb3sn,bcs,cuprate,ybco,hg1223,mgb2,febased,h3s,lah10,la327,lasch,hgpq,micro42
+口袋里的电|离子进去，离子出来，骨架最好别动。|volta,leadacid,leclanche,tis2,lco,graphan,yoshino,liion,lfp,nmc,lgps,naion,blade,hfcel
+看见原子|从刀刃上的缺口，到原子自己的抖动。|micrographia,sorby,xray,laue,bragg,tem,seedisl,fim,stm,abercorr,ptycho
+飞起来|飞得多高多快，由最热的那片叶子和最轻的那张皮说了算。|alhall,dural,al7075,nimonic,kroll,dirsol,sxblade,tbc,cfrp,b787,sicsic,recblade
+向活物学|生命只有软东西和常温，却做出了又强又韧的材料。|spear,silk,velcro,nacre,lotus,gecko,spidersilk,selfheal,bioconc,superwood,petase
+空的有用|有时候，值钱的是没有材料的地方。|charcoal,zeolite,dynamite,aerogel,synzeo,roloeb,mcm41,robson,kitagawa,mof5,mofwater,calf20
+先算到，再做到|从周期表上的空格，到机器开出的单子。|mendel,galliump,ge,iiiv,yincohen,ti,h3s,csp,matproj,gnome,alab,mattergen,mofgen

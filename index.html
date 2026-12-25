@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>材料学疆域图</title>
+<meta name="description" content="把材料学画成一块正在凝固的金属：二十七个学科是晶粒，六百一十种材料、道理和工艺是晶核，从石器长到 2026 年。">
+<meta property="og:title" content="材料学疆域图">
+<meta property="og:description" content="一块正在凝固的金属：六百一十颗晶核，从三百三十万年前的石器长到今天。">
+<meta property="og:image" content="https://wanglu2016.github.io/cailiaoxue-jiangyu/assets/preview.jpg">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/jiangyu.css">
+</head>
+<body class="map">
+<header class="top"></header>
+<main>
+  <section class="field" aria-label="地图">
+    <canvas id="gl"></canvas><canvas id="ov"></canvas>
+    <div class="when"><div class="yr"><span id="yn">2026</span><small id="yu">年</small></div><p id="ct"></p></div>
+    <div class="tools">
+      <div class="seg" id="layer" role="group" aria-label="图层"></div>
+      <div class="seg" role="group" aria-label="缩放"><button id="zi" aria-label="放大">＋</button><button id="zo" aria-label="缩小">－</button><button id="zf">全图</button></div>
+    </div>
+    <div class="scale" id="scale"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+  <aside class="side">
+    <div class="find"><input id="q" type="search" placeholder="找材料、人名、国，如 青铜、鲍林、玻璃" aria-label="搜索" autocomplete="off"><div id="hits" hidden></div></div>
+    <div class="tabs" role="tablist"></div>
+    <div class="pane" id="pane"></div>
+  </aside>
+  <section class="time" aria-label="时间轴">
+    <button id="play" aria-label="播放"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button>
+    <canvas id="tl" tabindex="0" role="slider" aria-label="年份"></canvas>
+  </section>
+</main>
+<script src="assets/site.js"></script>
+<script src="assets/d-jiangyu.js"></script>
+<script src="assets/d-jingti.js"></script>
+<script src="assets/crystal.js"></script>
+<script src="assets/jinxiang.js"></script>
+<script src="assets/jiangyu.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工艺：炉子里的疆域 · 材料学疆域图</title>
+<meta name="description" content="相图是材料学自己的疆域图。拖动成分和温度，看目镜里的组织怎样变：青铜、钢、黄铜、焊锡、高温合金。">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/gongyi.css">
+</head>
+<body>
+<header class="top"></header>
+<main class="wrap">
+  <div class="lead"><h1>炉子里的疆域</h1><p>材料学早就有自己的疆域图，叫相图。横着是成分，竖着是温度，每一块是一种原子的站法。按住圆点拖一拖：同样的两种元素，配比和冷热不同，就是不同的东西。</p></div>
+  <div class="pick" id="pick" role="tablist" aria-label="合金"></div>
+  <section class="bench">
+    <div class="dia"><canvas id="pd" tabindex="0" aria-label="相图"></canvas><div class="chips" id="chips"></div><section class="story" id="story"></section></div>
+    <div class="eye">
+      <div class="lens"><canvas id="mg" width="720" height="720"></canvas></div>
+      <div class="ctl"><button class="btn main" id="cool">从熔体冷下来</button><button class="btn" id="quench" hidden>就地淬火</button></div>
+      <div id="read"></div>
+      <canvas id="cc" aria-label="冷却曲线"></canvas>
+    </div>
+  </section>
+  <p class="note" style="margin-top:34px">相图除铜–锡外，都由热力学数据库算出：铁–碳按亚稳平衡（渗碳体），用 Broshe 等的参数；铜–锌、铜–镍、铝–硅、铝–铜用 COST 507；铅–锡用日本 NIMS 的参数；镍–铝用 Dupin 2001；铁–铬用 MatCalc 开放钢铁数据库。铜–锡没有可自由使用的数据库，按手册上的不变反应描出。目镜里的组织按杠杆定律算出各部分的份额，形状是示意；真实的组织还跟冷得多快、有没有杂质有关。硬度只是由碳含量粗估。</p>
+  <footer class="foot"></footer>
+</main>
+<script src="assets/site.js"></script>
+<script src="assets/d-xiangtu.js"></script>
+<script src="assets/mujing.js"></script>
+<script src="assets/gongyi.js"></script>
+</body>
+</html>
